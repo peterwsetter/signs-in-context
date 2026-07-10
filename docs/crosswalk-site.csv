@@ -1,0 +1,5 @@
+site_id,site_name,country,region,latitude,longitude,geonames_uri,aat_uri,wikidata_qid,access_notes
+1,Font-de-Gaume,France,Dordogne,44.93703,1.02683,https://www.geonames.org/12519036/grotte-de-font-de-gaume.html,http://vocab.getty.edu/tgn/8712257,Q914743,
+2,Rouffignac,France,Dordogne,45.008889,0.9875,,,Q550252,
+3,Combarelles,France,Dordogne,44.94386,1.04205,https://www.geonames.org/12495715/grotte-des-combarelles.html,,Q1487492,
+4,Bernifal,France,Dordogne,44.931,1.068,,,Q549339,
