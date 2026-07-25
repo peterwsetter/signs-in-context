@@ -31,10 +31,10 @@ motif_type_id,motif_class,motif,motif_family,description,aat_uri,aat_relation,wi
 30,sign,Spiral,complex,Spiral-shaped form,http://vocab.getty.edu/aat/300163114,closeMatch,Q189114,closeMatch,,,,
 31,sign,Negative hand,hand,Hand stencil (sprayed pigment around hand),,,Q3278315,exactMatch,,,,
 32,sign,Positive hand,hand,Hand print (pigment-coated hand pressed to wall),http://vocab.getty.edu/aat/300389853,closeMatch,,,,,,
-101,animal,Horse,NULL,Wild Horse / Equus ferus,,,Q233608,represents,46C13141,closeMatch,,46C13141 is ICONCLASS's only defined 'horse' (transport branch)
+101,animal,Horse,NULL,Wild Horse / Equus ferus,,,Q233608,represents,46C13141,broadMatch,,46C13141 is ICONCLASS's only defined 'horse' (transport branch)
 102,animal,Bison,NULL,Steppe bison / Bison priscus,,,Q830854,represents,25F24(BISON),closeMatch,,
 103,animal,Aurochs,NULL,Wild cattle / Bos primigenius,,,Q168903,represents,25F24,broadMatch,,Generic 25F24 to avoid husbandry (47I) frame and bison conflation; species in Wikidata
-104,animal,Mammoth,NULL,Woolly mammoth / Mammuthus primigenius,,,Q3699044,represents,25F81,broadMatch,,
+104,animal,Mammoth,NULL,Woolly mammoth / Mammuthus primigenius,,,Q3699044,represents,,,,"Possible 25F81 prehistoric animals, but overly broad"
 105,animal,Reindeer,NULL,Rangifer tarandus,,,Q39624,represents,25F24(DEER),broadMatch,,
 106,animal,Red deer,NULL,Cervus elaphus,,,Q79794,represents,25F24(STAG),closeMatch,,
 107,animal,Ibex,NULL,Capra ibex & Capra pyrenaica,,,Q951220,represents,25F24(IBEX),closeMatch,,Genus
